@@ -1,4 +1,4 @@
-# Gest-o-de-Opera-es-e-Apoio-Comercial
+# Gestao-de-Operaces-e-Apoio-Comercial
 
 gestao-operacional-vendas/
 ├─ README.md               -> Apresentação e visão geral do projeto
