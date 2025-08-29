@@ -1,2 +1,11 @@
 # Gest-o-de-Opera-es-e-Apoio-Comercial
-Este repositório reúne práticas e modelos utilizados na organização de agendas, acompanhamento de KPIs e apoio às equipes de vendas. O objetivo é centralizar ferramentas e exemplos que possam auxiliar na gestão operacional, tomada de decisão e melhoria contínua.
+
+gestao-operacional-vendas/
+├─ README.md               -> Apresentação e visão geral do projeto
+├─ agendas/                -> Modelos de agendas e organização
+│   └─ exemplo_agenda.xlsx
+├─ kpis/                   -> Planilhas e templates de acompanhamento de KPIs
+│   └─ exemplo_kpis.xlsx
+├─ relatorios/             -> Exemplos de relatórios consolidados
+│   └─ modelo_relatorio.xlsx
+└─ docs/                   -> Documentos de apoio (PDFs, instruções, fluxos)
